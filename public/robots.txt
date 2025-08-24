@@ -1,0 +1,45 @@
+
+# Allow all web crawlers
+User-agent: *
+Allow: /
+
+# Specific high-priority pages
+Allow: /
+Allow: /about
+Allow: /detailing
+Allow: /contact
+Allow: /ceramic-coating/automotive
+Allow: /ceramic-coating/marine
+Allow: /ceramic-coating/aviation
+Allow: /ceramic-coating/industrial
+Allow: /ceramic-coating/signage
+Allow: /paint-protection-film
+Allow: /window-tinting/automotive
+Allow: /window-tinting/residential
+Allow: /window-tinting/commercial
+Allow: /careers
+Allow: /faq
+
+# Disallow access to certain files
+Disallow: /*.json$
+Disallow: /*.xml$
+Disallow: /api/
+
+# Sitemap location
+Sitemap: https://detailpros.ky/sitemap.xml
+
+# Specific bot rules
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Twitterbot
+Allow: /
+
+User-agent: facebookexternalhit
+Allow: /
+
+# Crawl delay for better server performance
+Crawl-delay: 10
