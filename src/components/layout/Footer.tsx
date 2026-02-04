@@ -210,7 +210,7 @@ const Footer = () => {
         <div className="flex flex-col md:flex-row md:justify-between items-center">
           <div className="mb-4 md:mb-0">
             <p className="text-sm text-gray-400">
-              © 2025 Wetworx Ltd. All rights reserved. Made with ❤️ and lots of 🍺 by <a href="https://www.sparkframelabs.com" target="_blank" rel="noopener noreferrer" className="hover:text-detailpros-pink">Kevin Ramirez</a>
+              © 2025 Wetworx Ltd. All rights reserved. Made with ❤️ and lots of 🍺 by <a href="https://www.sparkframelabs.com" target="_blank" rel="noopener noreferrer" className="hover:text-detailpros-pink underline cursor-pointer">Spark Frame Labs</a>
             </p>
           </div>
           
